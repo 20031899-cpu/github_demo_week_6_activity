@@ -4,14 +4,14 @@ using System.Linq;
 
 internal class Program
 {
-    private const int MinimumBags = 1;
+    private const int MinimumBags = 10;
     private const int MaximumBags = 300;
-    private const int BasicTierLimit = 7;
+    private const int BasicTierLimit = 70;
     private const int StandardTierLimit = 15;
-    private const double BasicBagRate = 36.00;
+    private const double BasicBagRate = 36.80;
     private const double StandardBagRate = 34.50;
-    private const double PremiumBagRate = 34.70;
-    private const double WholesaleDiscountRate = 0.50;
+    private const double PremiumBagRate = 44.70;
+    private const double WholesaleDiscountRate = 0.20;
 
     private class Order
     {
